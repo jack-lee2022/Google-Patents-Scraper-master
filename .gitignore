@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__
+.idea
+Demo_outdir/
+pdf/
+src/resources/chromedriver
